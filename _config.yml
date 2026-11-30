@@ -1,0 +1,12 @@
+# Minimal Jekyll config. GitHub Pages builds the site automatically:
+# index.html / documents.html are served as-is,
+# and every notes/*.md with a front-matter header becomes a web page.
+title: Sungbeen Lee
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter_opts:
+    disable: true
+exclude:
+  - README.md
