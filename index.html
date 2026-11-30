@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sungbeen Lee</title>
+  <meta name="description" content="Sungbeen Lee — statistical genetics and single-cell genomics of the brain.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@300;400;700&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+  <!-- ===== Navbar (same on every page) ===== -->
+  <nav>
+    <div class="container">
+      <a class="brand" href="./"><b>Sungbeen</b> Lee</a>
+      <ul>
+        <li><a href="./" class="active">about</a></li>
+        <li><a href="#publications">publications</a></li>
+        <li><a href="documents.html">documents</a></li>
+        <li><a href="cv.pdf" target="_blank">cv</a></li>
+        <li><button id="theme-toggle" title="Toggle dark mode"><i class="fa-solid fa-moon"></i></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="post-header">
+      <h1 class="post-title"><b>Sungbeen</b> Lee</h1>
+      <p class="desc">Researcher, <a href="#">Guo Microglia Lab</a>, University of Pennsylvania</p>
+    </header>
+
+    <!-- ===== About ===== -->
+    <section class="about">
+      <div class="profile">
+        <img src="profile.jpg" alt="Sungbeen Lee">
+        <div class="addr">
+          Perelman School of Medicine<br>
+          University of Pennsylvania<br>
+          Philadelphia, PA
+        </div>
+      </div>
+
+      <p>
+        I am a researcher in the Guo Microglia Lab at the University of Pennsylvania,
+        working with <a href="#">Prof. Michael Guo</a>. My research uses statistical genetics
+        and single-cell genomics to understand how genetic variation shapes gene regulation
+        across brain cell types, and how these effects contribute to neurodegenerative and
+        psychiatric disease.
+      </p>
+      <p>
+        My current work focuses on large-scale single-cell eQTL (sc-eQTL) mapping and conditional
+        analysis across brain cell types, combined with fine-mapping, colocalization, and
+        integration with Alzheimer's disease and schizophrenia GWAS. I am also interested in
+        spatial transcriptomics, cell-type-specific gene regulatory networks, and Mendelian
+        randomization.
+      </p>
+      <p>
+        I also share study notes and learning materials on statistical genetics, single-cell
+        analysis, and the math behind them on the <a href="documents.html">documents</a> page.
+      </p>
+
+      <div class="social">
+        <a href="mailto:your.email@upenn.edu" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://orcid.org/0000-0000-0000-0000" title="ORCID" target="_blank"><i class="ai ai-orcid"></i></a>
+        <a href="https://scholar.google.com/citations?user=XXXXXXX" title="Google Scholar" target="_blank"><i class="ai ai-google-scholar"></i></a>
+        <a href="https://github.com/YOUR-GITHUB-ID" title="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/YOUR-ID" title="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="cv.pdf" title="CV" target="_blank"><i class="ai ai-cv"></i></a>
+      </div>
+      <p class="contact-note">The best way to reach me is by email.</p>
+    </section>
+
+    <!-- ===== News (newest first) ===== -->
+    <h2 class="section">news</h2>
+    <div class="news-wrap">
+      <table class="news">
+        <tr><td class="date">Nov 2026</td><td>Launched my website, with a new <a href="documents.html">documents</a> page for study notes.</td></tr>
+        <tr><td class="date">Oct 2026</td><td>Presented our sc-eQTL work at <a href="#">ASHG 2026</a>. (example — edit me)</td></tr>
+        <tr><td class="date">Aug 2026</td><td>Preprint on conditional sc-eQTLs across brain cell types posted on <a href="#">bioRxiv</a>. (example — edit me)</td></tr>
+      </table>
+    </div>
+
+    <!-- ===== Selected publications ===== -->
+    <h2 class="section" id="publications">selected publications</h2>
+    <ol class="bibliography">
+      <!-- Publication template: copy one <li> block per paper -->
+      <li>
+        <div class="abbr"><span>bioRxiv</span></div>
+        <div class="pub">
+          <div class="title">Title of your sc-eQTL conditional analysis paper</div>
+          <div class="author"><em>Sungbeen Lee</em>, Zane Hamdan, Sommer Huntress, Amy Yang, Michael Guo</div>
+          <div class="periodical">bioRxiv, 2026</div>
+          <div class="links">
+            <button class="abs-btn">Abs</button>
+            <a href="#" target="_blank">PDF</a>
+            <a href="#" target="_blank">Code</a>
+          </div>
+          <div class="abstract">Paste the abstract here. It is hidden until "Abs" is clicked.</div>
+        </div>
+      </li>
+
+      <li>
+        <div class="abbr"><span>Nat Genet</span></div>
+        <div class="pub">
+          <div class="title">Another paper title</div>
+          <div class="author">First Author, <em>Sungbeen Lee</em>, Michael Guo</div>
+          <div class="periodical">Nature Genetics, 2026 (in review)</div>
+          <div class="links">
+            <button class="abs-btn">Abs</button>
+            <a href="#" target="_blank">HTML</a>
+          </div>
+          <div class="abstract">Paste the abstract here.</div>
+        </div>
+      </li>
+    </ol>
+    <p class="note">For the full list, see <a href="https://scholar.google.com/citations?user=XXXXXXX" target="_blank">Google Scholar</a>.</p>
+  </main>
+
+  <footer>&copy; <span class="year"></span> Sungbeen Lee. Last updated November 2026.</footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>
